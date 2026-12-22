@@ -1,0 +1,6 @@
+DOMAIN = 'ring_kiosk_intercom'
+CONF_DING = 'ding_entity'
+CONF_DOOR = 'door_entity'
+CONF_KIOSK = 'kiosk'
+CONF_RTSP = 'rtsp_url'
+CONF_TLS = 'tls'

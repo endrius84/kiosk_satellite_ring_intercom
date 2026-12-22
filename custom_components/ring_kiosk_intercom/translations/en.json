@@ -1,0 +1,72 @@
+{
+  "title": "Kiosk Satellite Ring Intercom",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Kiosk Satellite Ring Intercom",
+        "data": {
+          "display_name": "Name shown on the kiosk",
+          "key": "Intercom key",
+          "tls": "Encrypt communications",
+          "rtsp_url": "go2rtc stream address",
+          "ding_entity": "Ring ding sensor (optional)",
+          "kiosk": "Kiosk to call (blank for the first one found)",
+          "port": "Port",
+          "network": "Network",
+          "door_entity": "Door lock (optional)"
+        },
+        "data_description": {
+          "key": "The same key as on your kiosks.",
+          "tls": "Must match the setting on your kiosks.",
+          "ding_entity": "When it rings, the kiosk is called.",
+          "door_entity": "Adds a Door button to the call screen on the kiosk."
+        }
+      },
+      "reconfigure": {
+        "title": "Kiosk Satellite Ring Intercom",
+        "data": {
+          "display_name": "Name shown on the kiosk",
+          "key": "Intercom key",
+          "tls": "Encrypt communications",
+          "rtsp_url": "go2rtc stream address",
+          "ding_entity": "Ring ding sensor (optional)",
+          "kiosk": "Kiosk to call (blank for the first one found)",
+          "port": "Port",
+          "network": "Network",
+          "door_entity": "Door lock (optional)"
+        },
+        "data_description": {
+          "key": "The same key as on your kiosks.",
+          "tls": "Must match the setting on your kiosks.",
+          "ding_entity": "When it rings, the kiosk is called.",
+          "door_entity": "Adds a Door button to the call screen on the kiosk."
+        }
+      }
+    },
+    "error": {
+      "short_key": "The key must be at least 16 characters.",
+      "bad_url": "This must start with rtsp://"
+    },
+    "abort": {
+      "no_network": "No usable local network was found.",
+      "already_configured": "Already set up.",
+      "reconfigure_successful": "Saved."
+    }
+  },
+  "services": {
+    "call": {
+      "name": "Call a kiosk",
+      "description": "Call a kiosk from the Ring intercom.",
+      "fields": {
+        "kiosk": {
+          "name": "Kiosk",
+          "description": "Kiosk name. Blank uses the one from setup."
+        }
+      }
+    },
+    "hang_up": {
+      "name": "Hang up",
+      "description": "End the call and leave the Ring session."
+    }
+  }
+}

@@ -1,0 +1,7 @@
+call:
+  fields:
+    kiosk:
+      example: Echo Show
+      selector:
+        text:
+hang_up:

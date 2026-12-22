@@ -1,0 +1,21 @@
+{
+  "domain": "ring_kiosk_intercom",
+  "name": "Kiosk Satellite Ring Intercom",
+  "codeowners": [
+    "@endrius84"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "http",
+    "network",
+    "zeroconf"
+  ],
+  "documentation": "https://github.com/endrius84/kiosk_satellite_ring_intercom",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/endrius84/kiosk_satellite_ring_intercom/issues",
+  "requirements": [
+    "av"
+  ],
+  "version": "0.2.0"
+}
